@@ -1,0 +1,9 @@
+7777bd3665c8bbad34776ea2af96834efb9f13ed22080ecbf2fe2d64f3af4e2e  ./README.md
+aadb428abae5fb7c42cf6f3db2dab8384323eb63a5b4001c2b13a479fc5d798d  ./SUBMISSION.md
+a5eb62cffcd5b1ecec18808c6cd0cbba189c25d2cbdbee3c77091049a2c7710b  ./code/solve.py
+a177667950f95a028ca1ff3bb91f22ee71fdd6106f1d16a2b977d95a48d36a4c  ./code/verify.py
+80f6de456ccd42457a2fcf5919b7cd476920f8558429e19445554d7ca8e3e998  ./data/table.csv
+ac11282b90cf318bf9c5eaa3ae88f4a11b05704c4e63c4e18e46893fede84f6a  ./data/table.json
+1a21e008e4098b843b25d19df6f509651a46aaa9b96a0d9a6a263cd96dba1192  ./logs/negative_control.log
+a9332c64316633eed480efc43e307c690cfee202a42299db953d616f75bd3af6  ./logs/solve.log
+74ecfec73abfd6b9d63643c2ce34493b34761f789bd35ecfae56b3108d78a556  ./logs/verify.log
